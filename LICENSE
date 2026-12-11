@@ -1,0 +1,68 @@
+
+PROPRIETARY SOFTWARE LICENSE
+SERVE — Sistema de Gestão e Operação para Estabelecimentos Gastronômicos
+
+Copyright (c) 2026 Calebe de Oliveira Souza.
+All Rights Reserved.
+
+1. OWNERSHIP
+
+The original source code, software architecture, documentation, designs, and other original materials developed for the SERVE project are the intellectual property of Calebe de Oliveira Souza, hereinafter referred to as the "Author", subject to applicable law and the rights of third parties.
+
+2. LIMITED PERMISSION
+
+The source code is publicly available solely for viewing, inspection, and professional or educational evaluation.
+
+No general license or authorization is granted to use, execute, reproduce, modify, distribute, sublicense, or commercially exploit the software.
+
+3. PROHIBITED ACTIVITIES
+
+Without the Author's prior express written authorization, no person or entity may:
+
+- Copy or reproduce the software, in whole or in part, outside the permissions granted by GitHub's Terms of Service.
+- Download, install, execute, deploy, or operate the software for personal, organizational, or commercial purposes.
+- Use the software in restaurants, businesses, or other establishments.
+- Sell, rent, sublicense, commercialize, or otherwise exploit the software.
+- Modify, adapt, translate, reverse engineer, or create derivative works, except where applicable law does not permit such restrictions.
+- Redistribute, publish, or make available copies of the software.
+- Incorporate any substantial portion of the original source code into another project.
+- Remove or alter copyright notices or author identification.
+- Present the software or its original materials as their own work.
+
+4. COMMERCIAL USE
+
+Any commercial use, deployment, installation, distribution, licensing, or provision of the SERVE software as a service requires a separate written agreement or explicit written authorization from the Author.
+
+5. NO TRANSFER OF OWNERSHIP
+
+Access to the public repository does not transfer ownership, copyright, or any other intellectual property rights to visitors, users, or third parties.
+
+All rights not expressly granted are reserved by the Author.
+
+6. THIRD-PARTY MATERIALS
+
+Third-party libraries, frameworks, dependencies, fonts, images, and other materials incorporated into the project remain subject to their respective licenses and terms.
+
+This license applies only to materials for which the Author holds the relevant rights.
+
+7. GITHUB PLATFORM TERMS
+
+This license does not override the rights granted to GitHub and its users under GitHub's Terms of Service, including the permissions necessary to view and fork public repositories within the GitHub platform.
+
+Such platform permissions do not constitute a general authorization to use, commercially exploit, or distribute the software outside the permissions granted by those terms.
+
+8. RESERVATION OF RIGHTS
+
+The Author reserves all rights not expressly granted herein.
+
+Any exception or additional permission must be granted through prior express written authorization by the Author.
+
+9. APPLICABLE LAW
+
+This license shall be interpreted in accordance with applicable Brazilian law, particularly Law No. 9,609/1998 (Software Law) and Law No. 9,610/1998 (Copyright Law), without prejudice to applicable mandatory legal provisions.
+
+10. DISCLAIMER
+
+The software is provided "AS IS", without warranties of any kind, to the extent permitted by applicable law.
+
+END OF LICENSE
