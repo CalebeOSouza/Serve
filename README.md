@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SERVE
 
-## Getting Started
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
 
-First, run the development server:
+## 📌 ABOUT
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+SERVE is a web-based restaurant management platform designed to simplify and centralize daily operations.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+It brings together essential tools for managing employees, tables, reservations, menus, orders, and payments in one place. By connecting different restaurant departments, SERVE helps improve workflow organization, communication, and operational efficiency.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📷 PROJECT PREVIEW
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+![SERVE Dashboard](./docs/images/dashboard.png)
 
-## Learn More
+![Restaurant Floor Plan](./docs/images/floor-plan.png)
 
-To learn more about Next.js, take a look at the following resources:
+![Kitchen Management](./docs/images/kitchen.png)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+![Cashier Panel](./docs/images/cashier.png)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+[![Visit this project](https://img.shields.io/badge/VISIT_THIS_PROJECT-1B325F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://serve-azure.vercel.app/)
 
-## Deploy on Vercel
+## 📄 LICENSE
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Proprietary Software — All Rights Reserved.**
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The source code is publicly available for viewing and evaluation purposes only. Any use, reproduction, modification, distribution, or commercial exploitation requires prior authorization.
+
+See the [LICENSE](LICENSE) file for the complete terms.
